@@ -28,7 +28,7 @@
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;overflow:hidden}
 body{background:var(--black);color:var(--cream);font-family:var(--text);font-size:17px;line-height:1.45;-webkit-tap-highlight-color:transparent}
-html[lang=cs] [lang=en],html[lang=en] [lang=cs]{display:none!important}
+html[lang=cs] [lang=en],html[lang=cs] [lang=it],html[lang=en] [lang=cs],html[lang=en] [lang=it],html[lang=it] [lang=cs],html[lang=it] [lang=en]{display:none!important}
 p{margin:0}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
@@ -103,10 +103,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 <div class="app">
   <header class="top">
-    <div class="r1"><button class="info" id="info" aria-label="Informace / Info"><svg class="im" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg><svg class="rs" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M19.5 14.7A8 8 0 1 1 16 5.1"/><path d="M14.3 1.6L16 5.1L12 5.5"/></svg><span class="m"><span lang="cs">VÍCE</span><span lang="en">MORE</span></span><span class="rs"><span lang="cs">ZNOVU</span><span lang="en">AGAIN</span></span></button><div class="lang" role="group" aria-label="Jazyk / Language">
-      <button id="l-cs" aria-pressed="true">CZ</button><button id="l-en" aria-pressed="false">EN</button>
+    <div class="r1"><button class="info" id="info" aria-label="Informace / Info"><svg class="im" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></svg><svg class="rs" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M19.5 14.7A8 8 0 1 1 16 5.1"/><path d="M14.3 1.6L16 5.1L12 5.5"/></svg><span class="m"><span lang="cs">VÍCE</span><span lang="en">MORE</span><span lang="it">ALTRO</span></span><span class="rs"><span lang="cs">ZNOVU</span><span lang="en">AGAIN</span><span lang="it">RIPARTI</span></span></button><div class="lang" role="group" aria-label="Jazyk / Language">
+      <button id="l-cs" aria-pressed="true">CZ</button><button id="l-en" aria-pressed="false">EN</button><button id="l-it" aria-pressed="false">IT</button>
     </div><img class="hlg" id="hlg" src="data:image/png;base64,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" alt="Ivy Kolcun" draggable="false"></div>
-    <div class="r2"><button class="back" id="back" aria-label="Zpět / Back" style="visibility:hidden"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="prog" id="prog" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="r2"><button class="back" id="back" aria-label="Zpět / Back / Indietro" style="visibility:hidden"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="prog" id="prog" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
   </header>
 
   <!-- 0 · ÚVOD -->
@@ -117,11 +117,11 @@ button{font:inherit;color:inherit;cursor:pointer}
   <section class="scene" id="s0" data-tap>
     <div class="mid">
       <div class="mark">přistiŽENA<span class="gd"></span></div>
-      <h1 class="big" style="font-size:clamp(30px,10vw,46px)"><span lang="cs">Čí příběhy dnes <em>uslyšíš</em>?</span><span lang="en">Whose stories will you <em>hear</em> today?</span></h1>
+      <h1 class="big" style="font-size:clamp(30px,10vw,46px)"><span lang="cs">Čí příběhy dnes <em>uslyšíš</em>?</span><span lang="en">Whose stories will you <em>hear</em> today?</span><span lang="it">Di chi <em>ascolterai</em> le storie oggi?</span></h1>
     </div>
     <div class="btns">
-      <button class="btn" data-go="1"><span lang="cs">Zjistit</span><span lang="en">Find out</span></button>
-      <p class="fine"><span lang="cs">Některé příběhy se dotýkají těžkých zkušeností.</span><span lang="en">Some of the stories touch on difficult experiences.</span></p>
+      <button class="btn" data-go="1"><span lang="cs">Zjistit</span><span lang="en">Find out</span><span lang="it">Scopri</span></button>
+      <p class="fine"><span lang="cs">Některé příběhy se dotýkají těžkých zkušeností.</span><span lang="en">Some of the stories touch on difficult experiences.</span><span lang="it">Alcune storie toccano esperienze difficili.</span></p>
     </div>
   </section>
 
@@ -136,53 +136,53 @@ button{font:inherit;color:inherit;cursor:pointer}
     #hint1{min-height:3em}
   </style>
   <section class="scene" id="s1">
-    <h2 class="big" style="font-size:clamp(26px,8.4vw,40px)"><span lang="cs">Čtyři <em>skutečné</em> ženy.</span><span lang="en">Four <em>real</em> women.</span></h2>
+    <h2 class="big" style="font-size:clamp(26px,8.4vw,40px)"><span lang="cs">Čtyři <em>skutečné</em> ženy.</span><span lang="en">Four <em>real</em> women.</span><span lang="it">Quattro donne <em>vere</em>.</span></h2>
     <div class="silks" id="silks">
-      <button class="sl" aria-pressed="false"><svg aria-hidden="true"><use href="#silk"/></svg><span><span lang="cs">Šamanka</span><span lang="en">Shaman</span></span></button>
-      <button class="sl" aria-pressed="false"><svg aria-hidden="true"><use href="#silk"/></svg><span><span lang="cs">Burlesque performerka</span><span lang="en">Burlesque performer</span></span></button>
-      <button class="sl" aria-pressed="false"><svg aria-hidden="true"><use href="#silk"/></svg><span><span lang="cs">Marketingová manažerka</span><span lang="en">Marketing manager</span></span></button>
-      <button class="sl" aria-pressed="false"><svg aria-hidden="true"><use href="#silk"/></svg><span><span lang="cs">Akrobatka</span><span lang="en">Acrobat</span></span></button>
+      <button class="sl" aria-pressed="false"><svg aria-hidden="true"><use href="#silk"/></svg><span><span lang="cs">Šamanka</span><span lang="en">Shaman</span><span lang="it">Sciamana</span></span></button>
+      <button class="sl" aria-pressed="false"><svg aria-hidden="true"><use href="#silk"/></svg><span><span lang="cs">Burlesque performerka</span><span lang="en">Burlesque performer</span><span lang="it">Performer burlesque</span></span></button>
+      <button class="sl" aria-pressed="false"><svg aria-hidden="true"><use href="#silk"/></svg><span><span lang="cs">Marketingová manažerka</span><span lang="en">Marketing manager</span><span lang="it">Marketing manager</span></span></button>
+      <button class="sl" aria-pressed="false"><svg aria-hidden="true"><use href="#silk"/></svg><span><span lang="cs">Akrobatka</span><span lang="en">Acrobat</span><span lang="it">Acrobata</span></span></button>
     </div>
     <p class="small" id="hint1" aria-live="polite"></p>
-    <div class="btns"><button class="btn" data-go="2" id="n1" disabled><span lang="cs">Dál</span><span lang="en">Next</span></button></div>
+    <div class="btns"><button class="btn" data-go="2" id="n1" disabled><span lang="cs">Dál</span><span lang="en">Next</span><span lang="it">Avanti</span></button></div>
   </section>
 
   <!-- 2 · ROBOTKA -->
   <section class="scene" id="s2" data-tap>
     <div class="mid">
-      <h2 class="big"><span lang="cs">Příběhy vypráví <em>robotka</em>.</span><span lang="en">The stories are told by a <em>robot</em>.</span></h2>
-      <p class="small"><span lang="cs">Jmenuje se Rachel.</span><span lang="en">Her name is Rachel.</span></p>
+      <h2 class="big"><span lang="cs">Příběhy vypráví <em>robotka</em>.</span><span lang="en">The stories are told by a <em>robot</em>.</span><span lang="it">Le storie sono raccontate da una <em>robot</em>.</span></h2>
+      <p class="small"><span lang="cs">Jmenuje se Rachel.</span><span lang="en">Her name is Rachel.</span><span lang="it">Si chiama Rachel.</span></p>
     </div>
-    <div class="btns"><button class="btn" data-go="3"><span lang="cs">Dál</span><span lang="en">Next</span></button></div>
+    <div class="btns"><button class="btn" data-go="3"><span lang="cs">Dál</span><span lang="en">Next</span><span lang="it">Avanti</span></button></div>
   </section>
 
     <!-- 3 · SKUTEČNÉ -->
   <section class="scene" id="s3" data-tap>
     <div class="mid">
-      <h2 class="big"><span lang="cs">Ale příběhy jsou <em>skutečné</em>.</span><span lang="en">But the stories are <em>real</em>.</span></h2>
-      <p class="small" style="color:var(--cream);font-weight:400"><span lang="cs">Neexistuju, ale čtyři ženy ano</span><span lang="en">I don't exist, but four women do</span><span class="gd"></span><br><span style="color:var(--muted);font-size:.8em;letter-spacing:.14em;text-transform:uppercase;font-weight:300"><span lang="cs">Rachel, robotka</span><span lang="en">Rachel, robot</span></span></p>
+      <h2 class="big"><span lang="cs">Ale příběhy jsou <em>skutečné</em>.</span><span lang="en">But the stories are <em>real</em>.</span><span lang="it">Ma le storie sono <em>vere</em>.</span></h2>
+      <p class="small" style="color:var(--cream);font-weight:400"><span lang="cs">Neexistuju, ale čtyři ženy ano</span><span lang="en">I don't exist, but four women do</span><span lang="it">Io non esisto, ma quattro donne sì</span><span class="gd"></span><br><span style="color:var(--muted);font-size:.8em;letter-spacing:.14em;text-transform:uppercase;font-weight:300"><span lang="cs">Rachel, robotka</span><span lang="en">Rachel, robot</span><span lang="it">Rachel, robot</span></span></p>
     </div>
-    <div class="btns"><button class="btn" data-go="4"><span lang="cs">Dál</span><span lang="en">Next</span></button></div>
+    <div class="btns"><button class="btn" data-go="4"><span lang="cs">Dál</span><span lang="en">Next</span><span lang="it">Avanti</span></button></div>
   </section>
 
   <!-- 2b · OTÁZKA -->
   <section class="scene" id="s2b" data-tap>
     <div class="mid">
-      <h2 class="big"><span lang="cs">Robotka vždy položí <em>otázku</em>.</span><span lang="en">The robot always asks a <em>question</em>.</span></h2>
-      <p class="small" style="color:var(--cream);font-weight:400"><span lang="cs">Všechny čtyři ženy na ni odpovídají.</span><span lang="en">All four women answer it.</span></p>
+      <h2 class="big"><span lang="cs">Robotka vždy položí <em>otázku</em>.</span><span lang="en">The robot always asks a <em>question</em>.</span><span lang="it">La robot pone sempre una <em>domanda</em>.</span></h2>
+      <p class="small" style="color:var(--cream);font-weight:400"><span lang="cs">Všechny čtyři ženy na ni odpovídají.</span><span lang="en">All four women answer it.</span><span lang="it">Tutte e quattro le donne rispondono.</span></p>
     </div>
-    <div class="btns"><button class="btn" data-go="5"><span lang="cs">Dál</span><span lang="en">Next</span></button></div>
+    <div class="btns"><button class="btn" data-go="5"><span lang="cs">Dál</span><span lang="en">Next</span><span lang="it">Avanti</span></button></div>
   </section>
 
   <!-- 4 · NEBUDEŠ VĚDĚT -->
   <section class="scene" id="s4">
     <div class="mid">
-      <h2 class="big"><span lang="cs">Nebudeš vědět, <em>která odpověď</em> komu patří.</span><span lang="en">You won't know <em>which answer</em> belongs to whom.</span></h2>
-      <p class="small"><span lang="cs">Pořadí je navíc u každé otázky pomíchané.</span><span lang="en">The order is shuffled for every question, too.</span></p>
+      <h2 class="big"><span lang="cs">Nebudeš vědět, <em>která odpověď</em> komu patří.</span><span lang="en">You won't know <em>which answer</em> belongs to whom.</span><span lang="it">Non saprai <em>quale risposta</em> appartiene a chi.</span></h2>
+      <p class="small"><span lang="cs">Pořadí je navíc u každé otázky pomíchané.</span><span lang="en">The order is shuffled for every question, too.</span><span lang="it">Per di più, l'ordine delle risposte cambia a ogni domanda.</span></p>
     </div>
     <div class="btns">
-      <button class="btn" data-go="6"><span lang="cs">Zkusit tipovat</span><span lang="en">Try guessing</span></button>
-      <button class="btn ghost" data-go="7"><span lang="cs">Přeskočit</span><span lang="en">Skip</span></button>
+      <button class="btn" data-go="6"><span lang="cs">Zkusit tipovat</span><span lang="en">Try guessing</span><span lang="it">Prova a indovinare</span></button>
+      <button class="btn ghost" data-go="7"><span lang="cs">Přeskočit</span><span lang="en">Skip</span><span lang="it">Salta</span></button>
     </div>
   </section>
 
@@ -201,7 +201,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     .chips button[aria-pressed=true]{background:var(--cream);color:var(--black);border-color:var(--cream)}
   </style>
   <section class="scene" id="s5" hidden>
-    <div class="gh"><span class="l"><svg aria-hidden="true"><use href="#glove"/></svg><span><span lang="cs">Komu patří?</span><span lang="en">Whose is it?</span></span></span><span class="pips" id="pips"><i></i><i></i><i></i><i></i></span></div>
+    <div class="gh"><span class="l"><svg aria-hidden="true"><use href="#glove"/></svg><span><span lang="cs">Komu patří?</span><span lang="en">Whose is it?</span><span lang="it">Di chi è?</span></span></span><span class="pips" id="pips"><i></i><i></i><i></i><i></i></span></div>
     <div class="frag" id="frag" aria-live="polite"></div>
     <div class="chips" id="chips"></div>
   </section>
@@ -251,20 +251,20 @@ button{font:inherit;color:inherit;cursor:pointer}
   </style>
   <section class="scene" id="s6" hidden>
     <div class="mid">
-      <h2 class="big"><span lang="cs">Za chvíli zhasnou <em>světla</em> a ty se ponoříš do příběhů.</span><span lang="en">The <em>lights</em> go down, and you step into the stories.</span></h2>
-      <p class="small" style="color:var(--cream);font-weight:400"><span lang="cs">A co ten tvůj příběh?</span><span lang="en">And what about your story?</span></p>
+      <h2 class="big"><span lang="cs">Za chvíli zhasnou <em>světla</em> a ty se ponoříš do příběhů.</span><span lang="en">The <em>lights</em> go down, and you step into the stories.</span><span lang="it">Si spengono le <em>luci</em> e ti immergi nelle storie.</span></h2>
+      <p class="small" style="color:var(--cream);font-weight:400"><span lang="cs">A co ten tvůj příběh?</span><span lang="en">And what about your story?</span><span lang="it">E la tua storia?</span></p>
     </div>
     <div class="tiles">
-      <button class="tile" data-sheet="story"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12h-9l-5 4v-4H4z"/><path d="M8 9h8M8 12.2h5"/></svg><span><span lang="cs">Sdílet svůj příběh</span><span lang="en">Share your story</span></span></button>
-      <button class="tile" data-sheet="crew"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M15 14.6c3 .1 6 1.7 6 5.4"/></svg><span><span lang="cs">Tvůrčí tým</span><span lang="en">Creative team</span></span></button>
-      <button class="tile" data-sheet="how"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5zM12 6v13"/></svg><span><span lang="cs">Jak vznikla přistiŽENA</span><span lang="en">How it was made</span></span></button>
-      <button class="tile" data-sheet="more"><svg class="ti masks" viewBox="0 0 28 24" aria-hidden="true"><g transform="translate(8.5 9) rotate(-12)"><path d="M-6 -6Q0 -8 6 -6V1Q6 7 0 7.5Q-6 7 -6 1Z"/><path d="M-3.8 -2Q-2.6 -3.4 -1.4 -2M1.4 -2Q2.6 -3.4 3.8 -2M-3 2Q0 5.6 3 2"/></g><g transform="translate(19.5 15) rotate(12)"><path d="M-6 -6Q0 -8 6 -6V1Q6 7 0 7.5Q-6 7 -6 1Z"/><path d="M-3.8 -2.6Q-2.6 -1.2 -1.4 -2.6M1.4 -2.6Q2.6 -1.2 3.8 -2.6M-3 4.8Q0 1.6 3 4.8"/></g></svg><span><span lang="cs">Ivy a další tvorba</span><span lang="en">Ivy and more</span></span></button>
-      <button class="tile wide rev" data-sheet="review"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><span lang="cs">Napsat recenzi</span><span lang="en">Write a review</span></span></button>
+      <button class="tile" data-sheet="story"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12h-9l-5 4v-4H4z"/><path d="M8 9h8M8 12.2h5"/></svg><span><span lang="cs">Sdílet svůj příběh</span><span lang="en">Share your story</span><span lang="it">Condividi la tua storia</span></span></button>
+      <button class="tile" data-sheet="crew"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6M15 14.6c3 .1 6 1.7 6 5.4"/></svg><span><span lang="cs">Tvůrčí tým</span><span lang="en">Creative team</span><span lang="it">Team creativo</span></span></button>
+      <button class="tile" data-sheet="how"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5zM12 6v13"/></svg><span><span lang="cs">Jak vznikla přistiŽENA</span><span lang="en">How it was made</span><span lang="it">Com'è nata</span></span></button>
+      <button class="tile" data-sheet="more"><svg class="ti masks" viewBox="0 0 28 24" aria-hidden="true"><g transform="translate(8.5 9) rotate(-12)"><path d="M-6 -6Q0 -8 6 -6V1Q6 7 0 7.5Q-6 7 -6 1Z"/><path d="M-3.8 -2Q-2.6 -3.4 -1.4 -2M1.4 -2Q2.6 -3.4 3.8 -2M-3 2Q0 5.6 3 2"/></g><g transform="translate(19.5 15) rotate(12)"><path d="M-6 -6Q0 -8 6 -6V1Q6 7 0 7.5Q-6 7 -6 1Z"/><path d="M-3.8 -2.6Q-2.6 -1.2 -1.4 -2.6M1.4 -2.6Q2.6 -1.2 3.8 -2.6M-3 4.8Q0 1.6 3 4.8"/></g></svg><span><span lang="cs">Ivy a další tvorba</span><span lang="en">Ivy and more</span><span lang="it">Ivy e altro</span></span></button>
+      <button class="tile wide rev" data-sheet="review"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg><span><span lang="cs">Napsat recenzi</span><span lang="en">Write a review</span><span lang="it">Scrivi una recensione</span></span></button>
     </div>
-    <a class="share" href="https://www.instagram.com/ivy.kolcun" target="_blank" rel="noopener"><span lang="cs">Sdílej své zážitky a označ mě na IG: <b>@ivy.kolcun</b></span><span lang="en">Share your experience and tag me on IG: <b>@ivy.kolcun</b></span></a>
+    <a class="share" href="https://www.instagram.com/ivy.kolcun" target="_blank" rel="noopener"><span lang="cs">Sdílej své zážitky a označ mě na IG: <b>@ivy.kolcun</b></span><span lang="en">Share your experience and tag me on IG: <b>@ivy.kolcun</b></span><span lang="it">Condividi la tua esperienza e taggami su IG: <b>@ivy.kolcun</b></span></a>
     <div class="row2">
-      <button class="pwr" id="dim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8.5"/><path d="M7 6.2a8 8 0 1 0 10 0"/></svg><span><span lang="cs">Zhasnout displej</span><span lang="en">Dim the screen</span></span></button>
-      <button class="btn ghost" id="again"><span lang="cs">Znovu</span><span lang="en">Again</span></button>
+      <button class="pwr" id="dim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8.5"/><path d="M7 6.2a8 8 0 1 0 10 0"/></svg><span><span lang="cs">Zhasnout displej</span><span lang="en">Dim the screen</span><span lang="it">Spegni lo schermo</span></span></button>
+      <button class="btn ghost" id="again"><span lang="cs">Znovu</span><span lang="en">Again</span><span lang="it">Ancora</span></button>
     </div>
   </section>
 </div>
@@ -276,7 +276,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   #dark p{font-family:var(--display);font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
 </style>
 <div id="sheet" role="dialog" aria-modal="true"><div class="sh" id="shBox"></div></div>
-<div id="dark" role="button" tabindex="0" aria-label="Zpět / Back"><div class="dot"></div><p><span lang="cs">Užij si to · klepni pro návrat</span><span lang="en">Enjoy the show · tap to return</span></p></div>
+<div id="dark" role="button" tabindex="0" aria-label="Zpět / Back / Indietro"><div class="dot"></div><p><span lang="cs">Užij si to · klepni pro návrat</span><span lang="en">Enjoy the show · tap to return</span><span lang="it">Goditi lo spettacolo · tocca per tornare</span></p></div>
 
 <script>
 (function(){
@@ -285,11 +285,12 @@ button{font:inherit;color:inherit;cursor:pointer}
   function setLang(l){
     root.lang=l;
     document.getElementById('l-cs').setAttribute('aria-pressed',l==='cs');
-    document.getElementById('l-en').setAttribute('aria-pressed',l==='en');
+    document.getElementById('l-en').setAttribute('aria-pressed',l==='en');document.getElementById('l-it').setAttribute('aria-pressed',l==='it');
     if(window.__refresh)window.__refresh();
   }
   document.getElementById('l-cs').onclick=function(){setLang('cs')};
   document.getElementById('l-en').onclick=function(){setLang('en')};
+  document.getElementById('l-it').onclick=function(){setLang('it')};
   function L(o){return o[root.lang]||o.cs}
 
   var scenes=[].slice.call(document.querySelectorAll('.scene'));
@@ -328,7 +329,8 @@ button{font:inherit;color:inherit;cursor:pointer}
   var sl=[].slice.call(document.querySelectorAll('#silks .sl'));
   var hint=document.getElementById('hint1');
   var H={cs:['Dotkni se šál.','Ještě tři.','Ještě dvě.','Ještě jedna.','Jedna z nich je Ivy. Ostatní tři uslyšíš.'],
-         en:['Touch the silks.','Three more.','Two more.','One more.','One of them is Ivy. The other three you will hear.']};
+         en:['Touch the silks.','Three more.','Two more.','One more.','One of them is Ivy. The other three you will hear.'],
+         it:['Tocca i tessuti.','Ancora tre.','Ancora due.','Ancora una.','Una di loro è Ivy. Le altre tre le ascolterai.']};
   function r1(){
     var n=sl.filter(function(s){return s.getAttribute('aria-pressed')==='true'}).length;
     hint.textContent=H[root.lang][Math.min(n,4)];
@@ -340,15 +342,15 @@ button{font:inherit;color:inherit;cursor:pointer}
   /* 5 · hra: čtyři krátké úryvky (doslovně z dokumentu Všechny texty), další naskočí hned */
   var F=[
     {cs:'… Skočil nám kanec před auto, mega na poslední chvíli. Člověk nestihne mít strach. Největší strach byl v momentě, kdy byl všude kouř a to auto furt jelo a my jsme nevěděli, kam jede …',
-     en:"… A boar jumped in front of our car at the last minute. You don't have time to be afraid. The biggest fear was when there was smoke everywhere and the car was still going and we didn't know where …"},
+     en:"… A boar jumped in front of our car at the last minute. You don't have time to be afraid. The biggest fear was when there was smoke everywhere and the car was still going and we didn't know where …",it:"… Un cinghiale ci è saltato davanti alla macchina all'ultimo secondo. Non hai nemmeno il tempo di avere paura. La paura più grande è arrivata quando c'era fumo dappertutto, la macchina continuava ad andare e non sapevamo dove stesse andando …"},
     {cs:'… Mám sen, který vůbec není cool. Oprášit angličtinu. Nemuset pracovat jen v tom českém rybníčku, ale rozletět se do světa …',
-     en:"… I have a dream that's not cool at all. To brush up my English. So I don't have to work only in the Czech pond, but can fly out into the world …"},
+     en:"… I have a dream that's not cool at all. To brush up my English. So I don't have to work only in the Czech pond, but can fly out into the world …",it:"… Ho un sogno che non è per niente cool. Rispolverare l'inglese. Non dover lavorare solo in questo piccolo stagno ceco, ma spiccare il volo verso il mondo …"},
     {cs:'… Když se mnou vybuchl dům, pamatuju si tu radost, když jsem cítila, že moje tělo někam letí. Já konečně lítám! Vidíš, a lítám doteď …',
-     en:"… When the house exploded with me inside, I remember the joy of feeling my body flying. I'm finally flying! You see, and I'm still flying to this day …"},
+     en:"… When the house exploded with me inside, I remember the joy of feeling my body flying. I'm finally flying! You see, and I'm still flying to this day …",it:"… Quando la casa è esplosa con me dentro, ricordo la gioia che ho provato sentendo il mio corpo volare via. Finalmente volo! Vedi, e volo ancora oggi …"},
     {cs:'… Mám bucket list, co bych chtěla stihnout, než se reinkarnuju. Egypt, pyramidy, prostě historie. Ale nemám nic, co se musí stát, abych byla šťastná. Já jsem šťastná už takhle …',
-     en:"… I have a bucket list of things to do before I reincarnate. Egypt, the pyramids, just history. But nothing has to happen for me to be happy. I'm happy as I am …"}
+     en:"… I have a bucket list of things to do before I reincarnate. Egypt, the pyramids, just history. But nothing has to happen for me to be happy. I'm happy as I am …",it:"… Ho una bucket list di cose che vorrei fare prima di reincarnarmi. L'Egitto, le piramidi, insomma la storia. Ma non c'è niente che debba accadere per rendermi felice. Sono felice già così …"}
   ];
-  var R=[{cs:'Šamanka',en:'Shaman'},{cs:'Burlesque performerka',en:'Burlesque performer'},{cs:'Marketingová manažerka',en:'Marketing manager'},{cs:'Akrobatka',en:'Acrobat'}];
+  var R=[{cs:'Šamanka',en:'Shaman',it:'Sciamana'},{cs:'Burlesque performerka',en:'Burlesque performer',it:'Performer burlesque'},{cs:'Marketingová manažerka',en:'Marketing manager',it:'Marketing manager'},{cs:'Akrobatka',en:'Acrobat',it:'Acrobata'}];
   var order=[],gi=-1,gcur=-1,locked=false;
   var frag=document.getElementById('frag'),chips=document.getElementById('chips'),pips=[].slice.call(document.querySelectorAll('#pips i'));
   function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
@@ -375,21 +377,21 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 
   /* dlaždice na konci: odkazy doplnit sem (prázdný řetězec = tlačítko je zatím neaktivní) */
-  var LINKS={review:[['https://g.page/r/CagWRFxruXaSEBM/review',{cs:'Napsat recenzi na Googlu',en:'Write a Google review'}]],story:[['https://docs.google.com/forms/d/e/1FAIpQLScwBxglql4rB2lRD3Sqn1N3EaZEdwfkgHCp_xy6BlOPQ-BUAw/viewform?usp=header',{cs:'Otevřít formulář',en:'Open the form'}]],how:[['https://www.archspace.cz/predstaveni-pristizena',{cs:'Číst rozhovor',en:'Read the interview'}]],more:[['https://ivykolcun.com',{cs:'ivykolcun.com',en:'ivykolcun.com'}]]};
+  var LINKS={review:[['https://g.page/r/CagWRFxruXaSEBM/review',{cs:'Napsat recenzi na Googlu',en:'Write a Google review',it:'Scrivi una recensione su Google'}]],story:[['https://docs.google.com/forms/d/e/1FAIpQLScwBxglql4rB2lRD3Sqn1N3EaZEdwfkgHCp_xy6BlOPQ-BUAw/viewform?usp=header',{cs:'Otevřít formulář',en:'Open the form',it:'Apri il modulo'}]],how:[['https://www.archspace.cz/predstaveni-pristizena',{cs:'Číst rozhovor',en:'Read the interview',it:'Leggi l\'intervista'}]],more:[['https://ivykolcun.com',{cs:'ivykolcun.com',en:'ivykolcun.com',it:'ivykolcun.com'}]]};
   var SH={
-    review:{t:{cs:'Napsat recenzi',en:'Write a review'},p:{cs:'Líbilo se ti představení? Pomůže, když napíšeš krátkou recenzi na Googlu.',en:'Did you enjoy the show? A short Google review would help.'}},
-    story:{t:{cs:'Sdílet svůj příběh',en:'Share your story'},p:{cs:'A jaký je ten tvůj příběh? Podělíš se o něj také?',en:'And what is YOUR story? Will you share it too?'},soon:1},
-    how:{t:{cs:'Jak vznikla přistiŽENA',en:'How přistiŽENA was made'},p:{cs:'„Přistižení“ je pro mě symbolem laskavosti. Ať už jsem někým, sama sebou, někde nebo někdy při čemkoli přisti-žena, stále jsem to já.',en:'“Caught” is a symbol of kindness for me. Whoever I am, wherever, whenever I am caught doing anything, I am still me.'},p2:{cs:'Co formovalo vznik přistiŽENY? Přečti si v rozhovoru.',en:'What shaped the creation of přistiŽENA? Read it in the interview (in Czech).'}},
-    more:{t:{cs:'Ivy a další tvorba',en:'Ivy and more'},p:{cs:'přistiŽENA (2024) je druhé autorské dílo Ivy Kolcun. Debutová obnaŽENA (2019) je stálicí české divadelně-novocirkusové scény. V koprodukci se Zoryou Blue vznikla v roce 2025 Blue Secret Show.',en:'přistiŽENA (2024) is the second original work by Ivy Kolcun. Her debut obnaŽENA (2019) is a staple of the Czech theatre and new-circus scene. In 2025, she co-produced Blue Secret Show with Zorya Blue.'}},
-    crew:{t:{cs:'Tvůrčí tým',en:'Creative team'},crew:[
-      [{cs:'Námět a koncept, účinkuje',en:'Concept and performance'},'Ivy Kolcun'],
-      [{cs:'Režie',en:'Direction'},'Fanny Bašista'],
-      [{cs:'Choreografie',en:'Choreography'},'Fanny Bašista, Ivy Kolcun'],
-      [{cs:'Videoprojekce',en:'Video projection'},'Tereza Adamusová, Aliatrix'],
-      [{cs:'Světla',en:'Light design'},'Lukáš Klíma'],
-      [{cs:'Technika a rigging',en:'Technique and rigging'},'Radim Eliáš'],
-      [{cs:'Průvodce bojovými technikami',en:'Combat techniques guide'},'Jan Allister']],
-      p:{cs:'Texty jsou autentické výpovědi čtyř žen.',en:'The texts are authentic statements of four women.'}}
+    review:{t:{cs:'Napsat recenzi',en:'Write a review',it:'Scrivi una recensione'},p:{cs:'Líbilo se ti představení? Pomůže, když napíšeš krátkou recenzi na Googlu.',en:'Did you enjoy the show? A short Google review would help.',it:'Ti è piaciuto lo spettacolo? Ci aiuterebbe molto se scrivessi una breve recensione su Google.'}},
+    story:{t:{cs:'Sdílet svůj příběh',en:'Share your story',it:'Condividi la tua storia'},p:{cs:'A jaký je ten tvůj příběh? Podělíš se o něj také?',en:'And what is YOUR story? Will you share it too?',it:'E qual è la TUA storia? La condividerai anche tu?'},soon:1},
+    how:{t:{cs:'Jak vznikla přistiŽENA',en:'How přistiŽENA was made',it:'Com\'è nata přistiŽENA'},p:{cs:'„Přistižení“ je pro mě symbolem laskavosti. Ať už jsem někým, sama sebou, někde nebo někdy při čemkoli přisti-žena, stále jsem to já.',en:'“Caught” is a symbol of kindness for me. Whoever I am, wherever, whenever I am caught doing anything, I am still me.',it:'«Caught» è per me un simbolo di gentilezza. Chiunque io sia, ovunque e in qualunque momento io venga colta mentre faccio qualsiasi cosa, resto sempre me stessa.'},p2:{cs:'Co formovalo vznik přistiŽENY? Přečti si v rozhovoru.',en:'What shaped the creation of přistiŽENA? Read it in the interview (in Czech).',it:'Che cosa ha dato origine a přistiŽENA? Lo racconta l\'intervista (in ceco).'}},
+    more:{t:{cs:'Ivy a další tvorba',en:'Ivy and more',it:'Ivy e altro'},p:{cs:'přistiŽENA (2024) je druhé autorské dílo Ivy Kolcun. Debutová obnaŽENA (2019) je stálicí české divadelně-novocirkusové scény. V koprodukci se Zoryou Blue vznikla v roce 2025 Blue Secret Show.',en:'přistiŽENA (2024) is the second original work by Ivy Kolcun. Her debut obnaŽENA (2019) is a staple of the Czech theatre and new-circus scene. In 2025, she co-produced Blue Secret Show with Zorya Blue.',it:'přistiŽENA (2024) è la seconda creazione d\'autrice di Ivy Kolcun. L\'esordio, obnaŽENA (2019), è un punto fermo della scena ceca del teatro e del nuovo circo. Nel 2025, in coproduzione con Zorya Blue, è nato Blue Secret Show.'}},
+    crew:{t:{cs:'Tvůrčí tým',en:'Creative team',it:'Team creativo'},crew:[
+      [{cs:'Námět a koncept, účinkuje',en:'Concept and performance',it:'Concept e interpretazione'},'Ivy Kolcun'],
+      [{cs:'Režie',en:'Direction',it:'Regia'},'Fanny Bašista'],
+      [{cs:'Choreografie',en:'Choreography',it:'Coreografia'},'Fanny Bašista, Ivy Kolcun'],
+      [{cs:'Videoprojekce',en:'Video projection',it:'Videoproiezioni'},'Tereza Adamusová, Aliatrix'],
+      [{cs:'Světla',en:'Light design',it:'Disegno luci'},'Lukáš Klíma'],
+      [{cs:'Technika a rigging',en:'Technique and rigging',it:'Tecnica e rigging'},'Radim Eliáš'],
+      [{cs:'Průvodce bojovými technikami',en:'Combat techniques guide',it:'Guida alle tecniche di combattimento'},'Jan Allister']],
+      p:{cs:'Texty jsou autentické výpovědi čtyř žen.',en:'The texts are authentic statements of four women.',it:'I testi sono testimonianze autentiche di quattro donne.'}}
   };
   var sheet=document.getElementById('sheet'),shBox=document.getElementById('shBox'),shKey=null;
   function rSheet(){
@@ -399,8 +401,8 @@ button{font:inherit;color:inherit;cursor:pointer}
     var p=document.createElement('p');p.textContent=L(d.p);shBox.appendChild(p);
     if(d.p2){var q=document.createElement('p');q.textContent=L(d.p2);shBox.appendChild(q)}
     (LINKS[shKey]||[]).forEach(function(l){var a=document.createElement('a');a.href=l[0];a.target='_blank';a.rel='noopener';a.className='btn';a.textContent=L(l[1]);shBox.appendChild(a)});
-    if(d.soon&&!(LINKS[shKey]||[]).length){var x=document.createElement('button');x.className='btn';x.disabled=true;x.textContent=L(d.soonLabel||{cs:'Odkaz na formulář brzy',en:'Form link coming soon'});shBox.appendChild(x)}
-    var c=document.createElement('button');c.className='btn ghost';c.textContent=L({cs:'Zavřít',en:'Close'});c.onclick=function(){sheet.classList.remove('on')};shBox.appendChild(c);
+    if(d.soon&&!(LINKS[shKey]||[]).length){var x=document.createElement('button');x.className='btn';x.disabled=true;x.textContent=L(d.soonLabel||{cs:'Odkaz na formulář brzy',en:'Form link coming soon',it:'Link al modulo in arrivo'});shBox.appendChild(x)}
+    var c=document.createElement('button');c.className='btn ghost';c.textContent=L({cs:'Zavřít',en:'Close',it:'Chiudi'});c.onclick=function(){sheet.classList.remove('on')};shBox.appendChild(c);
   }
   [].forEach.call(document.querySelectorAll('[data-sheet]'),function(t){t.onclick=function(e){e.stopPropagation();shKey=t.dataset.sheet;rSheet();sheet.classList.add('on')}});
   sheet.onclick=function(e){if(e.target===sheet)sheet.classList.remove('on')};
@@ -418,7 +420,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 
   window.__refresh=function(){r1();r5();rSheet()};
   var q=(location.search+location.hash).toLowerCase();
-  setLang(/lang=en|#en\b/.test(q)?'en':'cs');
+  setLang(/lang=it|#it\b/.test(q)?'it':/lang=en|#en\b/.test(q)?'en':'cs');
   r1();go(0);
 })();
 </script>
